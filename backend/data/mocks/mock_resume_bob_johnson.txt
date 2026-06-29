@@ -1,0 +1,19 @@
+Bob Johnson
+Email: bob.johnson@email.com
+Phone: 555-019-2834
+
+SUMMARY:
+Machine Learning Developer with 4 years of experience focusing on Natural Language Processing and backend API integrations.
+
+EXPERIENCE:
+Machine Learning Engineer | NLP Solutions | Jan 2022 - Present
+- Built and fine-tuned BERT and transformer models using Python and PyTorch.
+- Exposed models via high-throughput web APIs using FastAPI.
+- Implemented vector search indexes using FAISS.
+
+Software Engineer | CodeForge | Aug 2020 - Dec 2021
+- Created backend services using Python and Flask.
+- Integrated PostgreSQL databases and Redis caching layers.
+
+SKILLS:
+Python, PyTorch, FastAPI, Flask, PostgreSQL, Redis, Machine Learning, Deep Learning, Git

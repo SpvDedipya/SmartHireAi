@@ -1,0 +1,15 @@
+Senior Machine Learning Engineer
+Location: Remote
+Experience: 5+ years
+
+We are looking for a Senior Machine Learning Engineer to join our core AI team. You will lead the design and deployment of deep learning models.
+
+Required Skills:
+- Strong programming experience in Python.
+- Deep familiarity with deep learning frameworks like PyTorch.
+- Experience building production services and APIs using FastAPI.
+- Familiarity with cloud services like AWS and container orchestration.
+
+Preferred Qualifications:
+- 5+ years of software/machine learning experience.
+- Background in system design and database performance.

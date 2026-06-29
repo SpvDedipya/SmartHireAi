@@ -1,0 +1,22 @@
+Jane Smith
+Email: jane.smith@email.com
+Phone: 987-654-3210
+
+SUMMARY:
+Frontend developer specializing in building reactive, modern web applications. 3 years of hands-on experience using React and TypeScript.
+
+EXPERIENCE:
+Frontend Engineer | WebApps Ltd | Mar 2021 - Present
+- Created responsive interfaces using React, TypeScript, and Tailwind CSS.
+- Optimized frontend bundle sizes, increasing page load speed by 35%.
+- Worked in Agile Scrum sprints collaborating with product design teams.
+
+Junior Frontend Developer | AppStyle | Jan 2020 - Feb 2021
+- Maintained web codebases written in HTML, CSS, JavaScript, and Vue.
+- Deployed applications utilizing Docker containers.
+
+SKILLS:
+JavaScript, TypeScript, React, Vue, HTML, CSS, Tailwind CSS, Docker, Git
+
+CERTIFICATIONS:
+Certified Kubernetes Administrator (CKA)

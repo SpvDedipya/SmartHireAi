@@ -1,0 +1,23 @@
+John Doe
+Email: john.doe@email.com
+Phone: 123-456-7890
+
+SUMMARY:
+Senior Backend and Deep Learning Engineer with over 6 years of experience building scalable systems and training neural networks.
+
+EXPERIENCE:
+Senior AI Engineer | TechCorp | Jan 2021 - Present
+- Architected machine learning infrastructure using Python, TensorFlow, and Docker.
+- Designed system workflows in cloud platforms with AWS.
+- Led a team of 3 developers to migrate legacy models.
+
+Software Engineer | DevCorp | Jun 2018 - Dec 2020
+- Developed web applications with Python and Django.
+- Managed PostgreSQL database performance optimization and scaling.
+- Configured CI/CD pipelines using GitHub.
+
+SKILLS:
+Python, TensorFlow, Django, AWS, PostgreSQL, Docker, Git, CI/CD
+
+CERTIFICATIONS:
+AWS Certified Solutions Architect
